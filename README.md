@@ -12,7 +12,7 @@
 3. [기동전사 건담 버전](README-gundam.md) - 건담 세계관으로 배우는 버전 관리
 4. [어벤져스: 엔드게임 버전](README-avengers-endgame.md) - 어벤져스와 함께하는 SVN 모험
 5. [귀멸의 칼날 버전](README-kimetsu.md) - 귀멸의 칼날 스타일의 SVN 전투기
-6. [소확성](README-sokassuda.md) - SVN으로 소확성 달성하기
+6. [폭싹 속았수다](README-sokassuda.md) - SVN으로 폭싹 속았수다
 7. [나 혼자만 레벨업](README-sololeveling.md) - SVN으로 성장하는 개발자의 여정
 8. [오징어 게임](README-squid-game.md) - SVN으로 살아남기
 
